@@ -1,1 +1,1 @@
-Will do..
+Update to 1.2 soon - lot's of new features, some easter eggs as well.
