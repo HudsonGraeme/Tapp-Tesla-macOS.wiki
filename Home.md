@@ -2,3 +2,4 @@
 
 ***
 
+[Starting and Logging in](https://github.com/HudsonGraeme/Tapp-Tesla-macOS/wiki/Starting-and-logging-in)
