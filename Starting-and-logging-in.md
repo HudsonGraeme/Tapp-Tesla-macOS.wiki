@@ -6,6 +6,7 @@
 * Extract the TappInstaller.zip file.
 * Inside, you will find two files: `install.command` and `TappInstaller.app`
 * Launch `install.command`.
+    + [If you get an "Unidentified Developer" message, click this.](https://github.com/HudsonGraeme/Tapp-Tesla-macOS/wiki/Troubleshooting)
 * If you are prompted to enter your password, then do so.
 * TappInstaller.app should launch automatically and begin installing Tapp.
 * If the install displays a message saying success, then Tapp is installed in your Applications folder and ready for launch.
